@@ -1,0 +1,20 @@
+M001,Chicken Biryani,Meals,12000.0,12,/images/biryani.jpg
+M002,Veg Thali,Meals,9000.0,6,/images/vegthali.jpg
+M003,Fried Rice,Meals,8000.0,8,/images/friedrice.jpg
+M004,Masala Dosa,Meals,7000.0,14,/images/dosa.jpg
+M005,Butter Chicken,Main Course,13000.0,6,/images/butterchicken.jpg
+M006,Paneer Butter Masala,Main Course,11000.0,11,/images/paneer.jpg
+M007,Chicken Curry,Main Course,11500.0,10,/images/chickencurry.jpg
+M008,Grilled Fish,Main Course,15000.0,8,/images/grilledfish.jpg
+M009,French Fries,Starters,4000.0,24,/images/fries.jpg
+M010,Chicken Wings,Starters,9000.0,18,/images/wings.jpg
+M011,Garlic Bread,Starters,5000.0,17,/images/garlicbread.jpg
+M012,Spring Rolls,Starters,6000.0,21,/images/springrolls.jpg
+M013,Coke,Beverages,2000.0,28,/images/coke.jpg
+M014,Lassi,Beverages,3500.0,17,/images/lassi.jpg
+M015,Cold Coffee,Beverages,5000.0,15,/images/coldcoffee.jpg
+M016,Hot Tea,Beverages,1500.0,24,/images/tea.jpg
+M017,Chocolate Cake,Desserts,6000.0,12,/images/choccake.jpg
+M018,Vanilla Ice Cream,Desserts,5000.0,19,/images/icecream.jpg
+M019,Gulab Jamun,Desserts,4500.0,17,/images/gulabjamun.jpg
+M020,Brownie with Ice Cream,Desserts,8000.0,9,/images/brownie.jpg
